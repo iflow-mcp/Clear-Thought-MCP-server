@@ -1,9 +1,12 @@
 {
-  "name": "clear-thought-mcp-server",
+  "name": "@iflow-mcp/clear-thought-mcp-server",
   "version": "1.1.2",
   "description": "A Model Context Protocol (MCP) server that provides systematic thinking, mental models, and debugging approaches for enhanced problem-solving capabilities",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "clear-thought-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
